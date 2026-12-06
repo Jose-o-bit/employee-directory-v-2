@@ -26,3 +26,12 @@ export function getRandomEmployee() {
   const randomIndex = Math.floor(Math.random() * employees.length);
   return employees[randomIndex];
 }
+
+export function addEmployee(Name) {
+  const newEmployee = {
+    id: employees.length + 1,
+    name,
+  };
+  employees.push(newEmployee);
+  return newEmployee;
+}
